@@ -1,0 +1,28 @@
+# venv + build artifacts
+.venv/
+__pycache__/
+*.pyc
+site/
+.mkdocs_cache/
+
+# editor + OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# secrets — defense in depth (pre-commit also blocks)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# research artifacts that shouldn't be in version control
+research/*/findings/*.bin
+research/*/findings/*.pcap
+research/*/findings/*.dump
+research/*/data/raw/

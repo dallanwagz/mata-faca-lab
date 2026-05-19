@@ -1,0 +1,8 @@
+# Practitioner-tuned. Research writeups use long lines and inline HTML;
+# we keep the strict rules but turn off the ones that fight that workflow.
+default: true
+MD013: false   # line length — research writeups use long lines
+MD033: false   # inline HTML — admonitions and diagrams
+MD041: false   # first line H1 — MkDocs nav titles handle this
+MD024:
+  siblings_only: true
