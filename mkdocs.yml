@@ -10,6 +10,11 @@ copyright: >
 docs_dir: docs
 site_dir: site
 strict: true
+# Internal-only directories live under docs/ for editor proximity but are
+# excluded from the public site build. `hiring/` contains JDs, rubrics, and
+# calibration baselines that should not be public.
+exclude_docs: |
+  hiring/
 
 theme:
   name: material
