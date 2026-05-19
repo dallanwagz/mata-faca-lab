@@ -1,7 +1,7 @@
 site_name: Mata Faca Lab
 site_description: Security research, education, and evangelism.
-site_url: https://example.invalid/  # override in CI via MKDOCS_SITE_URL
-repo_url: https://github.com/REPLACE-ME/mata-faca-lab
+site_url: https://matafaca.com/
+repo_url: https://github.com/dallanwagz/mata-faca-lab
 repo_name: mata-faca-lab
 edit_uri: edit/main/docs/
 copyright: >
